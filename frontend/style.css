@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    background: #320568;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+canvas {
+    width: 300px !important;
+    height: 300px !important;
+    margin: 20px;
+    background: #66e2da;
+    padding: 10px;
+    border-radius: 10px;
+}  

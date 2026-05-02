@@ -1,0 +1,9 @@
+services:
+  backend:
+    build: .
+    container_name: devops-dashboard-backend
+    ports:
+      - "8001:8000"
+    volumes:
+      - .:/app
+    command: uvicorn backend.main:app --host 0.0.0.0 --port 8000
